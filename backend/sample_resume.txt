@@ -1,0 +1,1 @@
+John Doe\nSoftware Engineer\nExperience: Worked on React, Node.js, Python, Machine Learning.\nSkills: JavaScript, React, Node.js, Python, TensorFlow, scikit-learn, SQL, Docker\nProjects: Personal portfolio, ML model for resume ranking\nEducation: B.Tech CSE, 2026\n
